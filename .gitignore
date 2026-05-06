@@ -1,0 +1,45 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual env
+venv/
+.env/
+.env
+
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Docker
+docker-compose.override.yml
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter (por si acaso)
+.ipynb_checkpoints/
+
+# Mypy / lint
+.mypy_cache/
+.ruff_cache/
+
+# Local files
+*.sqlite3
